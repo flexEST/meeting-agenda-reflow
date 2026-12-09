@@ -1,0 +1,12 @@
+{
+  "start": "09:00",
+  "end": "10:00",
+  "breaks": [{"start": "09:25", "end": "09:30", "label": "Break"}],
+  "items": [
+    {"id":"briefing", "minutes":10, "latestEnd":"09:20"},
+    {"id":"review", "minutes":10, "fixed":"09:15", "after":["briefing"]},
+    {"id":"decisions", "minutes":12, "after":["review"]},
+    {"id":"incident-appendix", "minutes":18, "earliest":"09:30"},
+    {"id":"questions", "minutes":18, "earliest":"09:30", "priority":10}
+  ]
+}
